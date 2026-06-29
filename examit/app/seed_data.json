@@ -1,0 +1,7 @@
+[
+  { "name": "Иван Петров",    "email": "ivan@test.ru",   "age": 20 },
+  { "name": "Нигяр Алиева",   "email": "nigar@test.ru",  "age": 22 },
+  { "name": "Рашад Гусейнов", "email": "rashad@test.ru", "age": 25 },
+  { "name": "Дубль Иван",     "email": "ivan@test.ru",   "age": 30 },
+  { "name": "Без возраста",   "email": "noage@test.ru",  "age": null }
+]
